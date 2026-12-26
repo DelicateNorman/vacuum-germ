@@ -1,0 +1,1 @@
+direct Cartesian checks (zonal; planar homogeneous; planar lower): [292, 42, 49]

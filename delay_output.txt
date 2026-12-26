@@ -1,0 +1,8 @@
+m, rank, degree, coefficient: 3 6 1 256
+m, rank, degree, coefficient: 4 6 5 3456
+m, rank, degree, coefficient: 5 6 9 18432
+m, rank, degree, coefficient: 6 6 13 64000
+m, rank, degree, coefficient: 7 6 17 172800
+m, rank, degree, coefficient: 8 6 21 395136
+m, rank, degree, coefficient: 9 6 25 802816
+m, rank, degree, coefficient: 10 6 29 1492992

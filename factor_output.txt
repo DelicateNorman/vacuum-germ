@@ -1,0 +1,8 @@
+zonal m**2*(ell**2*m**2 + 2*ell**2*m + ell**2 - 4*ell*k*m - 4*ell*k + 3*ell*m**2 - 2*ell*m - 5*ell + 4*k**2 - 4*k*m + 8*k - 4*m + 4)/2
+discriminant -ell*m**2 + ell + m**2
+tilt and shift 2*m**2*(k - m)*(k - m + 1)
+zonal Jacobian factor -m
+planar j=0 -2*m**2*(-ell + 2*m)*(ell - 1)
+planar j=1 2*m**2*(ell - 2)*(ell - 1)
+planar lower q=0 2*m**2*(d + m)*(d - m + 1)
+planar lower q=1 2*d*m**2*(d - m)*(d - m + 1)
